@@ -1,0 +1,26 @@
+query_id	stratum	query_text
+q01	paraphrase	What do I need to take before enrolling in the AI course?
+q02	paraphrase	How do I transfer AP credits toward the math requirement?
+q03	paraphrase	Which CS courses fulfill the writing requirement for graduation?
+q04	paraphrase	What is the minimum GPA to stay in good standing at Trinity?
+q05	paraphrase	What topics are covered in the introductory data structures class?
+q06	paraphrase	How many classes do you need for a computer science degree?
+q07	paraphrase	What math background is expected for the calculus course?
+q08	paraphrase	Can engineering courses count toward multiple programs?
+q09	exact_code	CPSC 352 prerequisite
+q10	exact_code	MATH 131 course description
+q11	exact_code	CPSC 315 Writing Intensive
+q12	exact_code	CPSC 215 prerequisite
+q13	exact_code	MATH 205 topics
+q14	exact_code	ENGR 225 requirement
+q15	exact_code	CPSC 275 Computer Systems
+q16	exact_code	CPSC 115 grade requirement
+q17	negative	What is the tuition rate for Oxford University summer exchange?
+q18	negative	How do I apply for financial aid at Harvard Law School?
+q19	negative	What are the admission requirements for MIT graduate programs?
+q20	negative	Does Trinity offer a PhD program in quantum computing?
+q21	negative	What is the salary of a computer science professor at Stanford?
+q22	multi_hop	Can an engineering major substitute MATH 131 with AP Calculus and still take CPSC 352?
+q23	multi_hop	What is the full prerequisite chain from CPSC 115 to CPSC 352?
+q24	multi_hop	If a student is on academic probation, can they still enroll in 300-level CPSC electives?
+q25	multi_hop	Which courses satisfy both the Writing Intensive requirement and count toward the CS major?

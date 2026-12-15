@@ -1,0 +1,28 @@
+{
+  "q01": [
+    "Thought: User query: 'What do I need to take before enrolling in the AI course?'. Searching catalog.",
+    "Action: tool_search_catalog('What do I need to take before enrolling in the AI ...')",
+    "Observation: Retrieved 5 documents: ['trin_biology_182', 'trin_anthropology_106', 'trin_anthropology_086', 'trin_american_stu_040', 'trin_american_stu_019']",
+    "Thought: Broadening search with CS-specific terms.",
+    "Action: tool_search_catalog('What do I need to take before enrolling in the AI ...')",
+    "Observation: Added 3 focused docs.",
+    "CSP Validation: PASSED (attempt 1)."
+  ],
+  "q22": [
+    "Thought: User query: 'Can an engineering major substitute MATH 131 with AP Calculus and still take CPSC 352?'. Searching catalog.",
+    "Action: tool_search_catalog('Can an engineering major substitute MATH 131 with ...')",
+    "Observation: Retrieved 5 documents: ['cpsc_prereq_waiver_policy', 'cpsc_352_bulletin', 'cpsc_major_requirements', 'math_131_bulletin', 'cpsc_315_bulletin']",
+    "Thought: Query mentions 'MATH 131'. Checking prerequisites.",
+    "Action: tool_check_prerequisite('MATH 131')",
+    "Observation: Prerequisites for MATH 131: CPSC 215 (Data Structures) and MATH 131 (Calculus I), or permission of instructor.",
+    "Action: tool_search_catalog('MATH 131')",
+    "Observation: Focused retrieval added 3 docs.",
+    "Thought: Query relates to distribution/WI tags. Checking.",
+    "Action: tool_check_distribution('CPSC 315')",
+    "Observation: CPSC 315 tags: Capstone/Senior Seminar.",
+    "Thought: Query involves prerequisite waivers. Searching waiver policy.",
+    "Action: tool_search_catalog('prerequisite waiver policy')",
+    "Observation: Found 3 waiver-related docs.",
+    "CSP Validation: PASSED (attempt 1)."
+  ]
+}
